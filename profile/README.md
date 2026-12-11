@@ -23,7 +23,8 @@
 | Project | Stack | What It Solves |
 | :--- | :--- | :--- |
 | ⭐ **[`varium-ai/bosapi`](https://github.com/varium-ai/bosapi)** | `Go` · `React` · `Docker` | **Self-Hosted Enterprise AI Security Gateway** — Keep master OpenAI, Anthropic & Gemini keys and OAuth subscriptions off developer laptops. Issue scoped team keys (`bos_...`), enforce rolling budgets for **Claude Code**, **Codex** & **Cursor**, and redact leaked secrets in memory (`<50ms`, **0% token markup**). |
-| 🛡️ **[`varium-ai/bosapi-guardrail-action`](https://github.com/varium-ai/bosapi-guardrail-action)** | `GitHub Action` · `Node.js` | **CI/CD Prompt & Secret Guardrail** — Zero-dependency offline scanner for Pull Requests to catch leaked AI keys and Base64-obfuscated prompt-injection payloads across `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `skills/`. |
+| 🔌 **[`varium-ai/bosapi-mcp-server`](https://github.com/varium-ai/bosapi-mcp-server)** | `MCP Server` · `Node.js` · `Docker` | **Official Model Context Protocol Server** — Offline prompt-injection & secret-redaction guardrails plus read-only gateway readiness, masked team-key rolling quotas, and security-event triage for **Claude Code**, **Claude Desktop**, **Cursor** & **Windsurf**. |
+| 🛡️ **[`varium-ai/bosapi-guardrail-action`](https://github.com/varium-ai/bosapi-guardrail-action)** | `GitHub Action` · `Node.js` | **CI/CD Prompt & Secret Guardrail** — Zero-dependency offline scanner on [GitHub Marketplace](https://github.com/marketplace/actions/bos-api-prompt-secret-guardrail) to catch leaked AI keys and Base64-obfuscated prompt-injection payloads across `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, and `skills/`. |
 
 ### ⚡ Deploy BOS API in 60 Seconds
 
